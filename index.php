@@ -1,7 +1,7 @@
 
 <?php
 session_start();
-require_once "db.php";
+require_once __DIR__ . "/db.php";
 
 if (isset($_SESSION["user_id"])) {
     header("Location: dashboard.php");
@@ -49,7 +49,8 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
     <title>TaskFlow | Kyçu</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=20261216-blackgold-v2">
+<link rel="stylesheet" href="agency-os.css?v=agency20261216">
 </head>
 <body>
 
